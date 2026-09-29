@@ -6,7 +6,8 @@ and also XAML, AXAML, plain text and JSON for use in various desktop or mobile a
 
 # Download
 
-Soon available on the Windows app' store... 
+Now on the Windows app' store: 
+ https://apps.microsoft.com/store/detail/9N165ZT1533K
 
 # Palette from Color Wheel
 
