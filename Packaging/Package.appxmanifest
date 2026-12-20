@@ -10,7 +10,7 @@
   <Identity
     Name="7453LyTGames.PaletteDesigner"
     Publisher="CN=E971E657-133D-4A81-9DA6-E444C9B511B2"
-    Version="1.0.0.0" />
+    Version="1.0.1.0" />
 
   <Properties>
     <DisplayName>Palette Designer</DisplayName>

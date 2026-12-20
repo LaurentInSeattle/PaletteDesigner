@@ -107,11 +107,17 @@ public partial class App : ApplicationBase
     {
         ViewModel.TypeInitialize(ApplicationBase.AppHost);
 
+
         var logger = App.GetRequiredService<ILogger>();
         logger.Info("***      \\_o|o_/          ***");
         logger.Info("***  " + Application + "  ***");
         logger.Info("***  " + Version + "  ***"); 
         logger.Debug("OnStartupBegin begins");
+
+#if RELEASE
+        var toaster = App.GetRequiredService<IToaster>();
+        toaster.BreakOnError = false; 
+#endif
 
         // This needs to complete before all models are initialized.
         var fileManager = App.GetRequiredService<FileManagerModel>();
